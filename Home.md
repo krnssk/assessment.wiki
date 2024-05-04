@@ -1,6 +1,6 @@
-# About "An assessment of your good points"
+# About the "An assessment of your good points" sight
 ### Usage
 Please input your name, and push the "Assessment" button.
 
 ### Caution
-The surpport browser is Chrome only.
+The support browser is Chrome only.
